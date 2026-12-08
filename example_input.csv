@@ -1,0 +1,4 @@
+id,age,sex,BMI,neckcir_sitting,wasistcir,PSQI,TIB,WASO %TIB,Sleep Latency,REM Latency,Stage N3 Sleep % TST,REM sleep % TST,Total AHI_Total,HI_total,LowestO2SatInTIB,Lateral_%,PLMS_total_I
+synthetic_1,50,0,26.0,38.0,92.0,7,440,0.15,10,110,0.05,0.18,20,14,85,30,2
+synthetic_2,34,1,21.5,32.0,74.0,15,460,0.10,30,160,0.08,0.15,3,2,93,40,0
+synthetic_3,66,0,29.5,41.0,102.0,5,420,0.25,4,80,0.01,0.12,55,25,75,15,20

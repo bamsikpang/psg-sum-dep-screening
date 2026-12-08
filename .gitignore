@@ -1,0 +1,14 @@
+# never commit data or analysis outputs
+data/
+results/
+results_tables/
+figures/
+*.xlsx
+*.xls
+work/
+*.csv
+!example_input.csv
+predictions*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

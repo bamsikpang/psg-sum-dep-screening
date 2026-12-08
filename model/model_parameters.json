@@ -1,0 +1,351 @@
+{
+  "model": "Shrinkage linear discriminant analysis (scikit-learn LinearDiscriminantAnalysis, solver='lsqr', shrinkage=0.01), trained after standardization and class-imbalance handling (random_over, sampling_strategy=0.5) of the training data",
+  "outcome": "Clinically significant depressive symptoms (development: SCL-90-R Depression T score >= 63; external validation: BDI-II >= 20)",
+  "predictor_selection": {
+    "rule": "iterative VIF elimination (remove highest VIF until all VIF <= 10), KUAH training set (n = 2,186) only",
+    "n_candidates": 23,
+    "n_selected": 17,
+    "summary": "17 of 23 candidate predictors retained",
+    "candidates": [
+      "age",
+      "sex",
+      "BMI",
+      "neckcir_sitting",
+      "wasistcir",
+      "PSQI",
+      "TIB",
+      "TST",
+      "TWT %TIB",
+      "WASO %TIB",
+      "Sleep Latency",
+      "REM Latency",
+      "Sleep efficiency %",
+      "Stage N1N2 % TST",
+      "Stage N3 Sleep % TST",
+      "REM sleep % TST",
+      "Total AHI_Total",
+      "HI_total",
+      "LowestO2SatInTIB",
+      "Supine_%",
+      "Lateral_%",
+      "LMS_total_I",
+      "PLMS_total_I"
+    ],
+    "removed_in_order": [
+      "TWT %TIB",
+      "Stage N1N2 % TST",
+      "Sleep efficiency %",
+      "TST",
+      "Supine_%",
+      "LMS_total_I"
+    ],
+    "vif_table": [
+      {
+        "Candidate": "age",
+        "VIF_all_23": 1.752199431334659,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.7401541908504892
+      },
+      {
+        "Candidate": "sex",
+        "VIF_all_23": 3.2883182961759347,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 3.2827324039320405
+      },
+      {
+        "Candidate": "BMI",
+        "VIF_all_23": 6.235357450075318,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 6.208079888836996
+      },
+      {
+        "Candidate": "neckcir_sitting",
+        "VIF_all_23": 5.763552576272982,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 5.750165844819504
+      },
+      {
+        "Candidate": "wasistcir",
+        "VIF_all_23": 6.1590793286889856,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 6.138119058993949
+      },
+      {
+        "Candidate": "PSQI",
+        "VIF_all_23": 1.1069222363858606,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.1045081577129507
+      },
+      {
+        "Candidate": "TIB",
+        "VIF_all_23": 38.07666754001833,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.0755475355152009
+      },
+      {
+        "Candidate": "TST",
+        "VIF_all_23": 160.38382412334607,
+        "Step": 4.0,
+        "VIF_at_removal": 153.10780404498652,
+        "Selected": false,
+        "VIF_final_model": null
+      },
+      {
+        "Candidate": "TWT %TIB",
+        "VIF_all_23": 330298.6941162631,
+        "Step": 1.0,
+        "VIF_at_removal": 330298.6941162631,
+        "Selected": false,
+        "VIF_final_model": null
+      },
+      {
+        "Candidate": "WASO %TIB",
+        "VIF_all_23": 1234.7254001124,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.4609893539597862
+      },
+      {
+        "Candidate": "Sleep Latency",
+        "VIF_all_23": 152.1679226786105,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.130430456157569
+      },
+      {
+        "Candidate": "REM Latency",
+        "VIF_all_23": 1.614896937499212,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.598984773341258
+      },
+      {
+        "Candidate": "Sleep efficiency %",
+        "VIF_all_23": 329654.8300747298,
+        "Step": 3.0,
+        "VIF_at_removal": 1245.888952452332,
+        "Selected": false,
+        "VIF_final_model": null
+      },
+      {
+        "Candidate": "Stage N1N2 % TST",
+        "VIF_all_23": 15892.212233426128,
+        "Step": 2.0,
+        "VIF_at_removal": 15892.17956023371,
+        "Selected": false,
+        "VIF_final_model": null
+      },
+      {
+        "Candidate": "Stage N3 Sleep % TST",
+        "VIF_all_23": 7766.180907574877,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.3408606155515843
+      },
+      {
+        "Candidate": "REM sleep % TST",
+        "VIF_all_23": 6662.627284846097,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.6059258811753745
+      },
+      {
+        "Candidate": "Total AHI_Total",
+        "VIF_all_23": 4.687546381476463,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 4.618971117404904
+      },
+      {
+        "Candidate": "HI_total",
+        "VIF_all_23": 2.955987547246222,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 2.8938781069941184
+      },
+      {
+        "Candidate": "LowestO2SatInTIB",
+        "VIF_all_23": 2.2658680966859404,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 2.2538029263133943
+      },
+      {
+        "Candidate": "Supine_%",
+        "VIF_all_23": 94.84050414447825,
+        "Step": 5.0,
+        "VIF_at_removal": 94.64901157607046,
+        "Selected": false,
+        "VIF_final_model": null
+      },
+      {
+        "Candidate": "Lateral_%",
+        "VIF_all_23": 94.50180570110432,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.132200379725978
+      },
+      {
+        "Candidate": "LMS_total_I",
+        "VIF_all_23": 61.80936646491696,
+        "Step": 6.0,
+        "VIF_at_removal": 61.4916312762533,
+        "Selected": false,
+        "VIF_final_model": null
+      },
+      {
+        "Candidate": "PLMS_total_I",
+        "VIF_all_23": 60.491882533531374,
+        "Step": null,
+        "VIF_at_removal": null,
+        "Selected": true,
+        "VIF_final_model": 1.2098424628706927
+      }
+    ]
+  },
+  "features_in_order": [
+    "age",
+    "sex",
+    "BMI",
+    "neckcir_sitting",
+    "wasistcir",
+    "PSQI",
+    "TIB",
+    "WASO %TIB",
+    "Sleep Latency",
+    "REM Latency",
+    "Stage N3 Sleep % TST",
+    "REM sleep % TST",
+    "Total AHI_Total",
+    "HI_total",
+    "LowestO2SatInTIB",
+    "Lateral_%",
+    "PLMS_total_I"
+  ],
+  "feature_units": {
+    "age": "years",
+    "sex": "0 = male, 1 = female",
+    "BMI": "kg/m^2",
+    "neckcir_sitting": "cm, sitting",
+    "wasistcir": "cm",
+    "PSQI": "PSQI global score, 0-21",
+    "TIB": "minutes",
+    "WASO %TIB": "fraction of TIB, 0-1",
+    "Sleep Latency": "minutes",
+    "REM Latency": "minutes",
+    "Stage N3 Sleep % TST": "fraction of TST, 0-1",
+    "REM sleep % TST": "fraction of TST, 0-1",
+    "Total AHI_Total": "events/hour",
+    "HI_total": "events/hour",
+    "LowestO2SatInTIB": "% (SpO2 nadir)",
+    "Lateral_%": "% of time in lateral position, 0-100",
+    "PLMS_total_I": "events/hour"
+  },
+  "scaler_mean": [
+    51.77447392497713,
+    0.3321134492223239,
+    26.235818847209515,
+    37.153842634949676,
+    91.59977127172918,
+    8.956999085086917,
+    438.20114364135407,
+    0.160346375626258,
+    14.11697163769442,
+    125.58371454711802,
+    0.07139397188472095,
+    0.16726001816834402,
+    26.933440073193047,
+    17.68911253430924,
+    84.12763037511436,
+    27.873474547504117,
+    10.43233541964547
+  ],
+  "scaler_scale": [
+    15.670495111449899,
+    0.47097144931298623,
+    4.241988594858885,
+    3.6912629417523073,
+    10.662225861983362,
+    4.321373819729511,
+    40.83871881898667,
+    0.13196741765803865,
+    21.02633712419091,
+    76.47641696258685,
+    0.08051374431875752,
+    0.07460752442347342,
+    24.08072070297861,
+    15.511784630818553,
+    9.00054362303861,
+    24.229395630503987,
+    21.390562629404208
+  ],
+  "lda_coef": [
+    -0.39306382781263177,
+    -0.03763870440712143,
+    0.09023885715887715,
+    -0.4365725212150154,
+    0.5694059489670894,
+    1.1125414649662457,
+    -0.12628645295011065,
+    -0.13822051639798041,
+    0.1710256227405396,
+    0.2536908690777075,
+    0.09182470737146159,
+    0.02096785452539014,
+    -0.28331195451323604,
+    0.05118571863911829,
+    0.042831647527719646,
+    -0.11206190025296212,
+    -0.11676288184613146
+  ],
+  "lda_intercept": -1.4098862431547112,
+  "probability": "p = 1 / (1 + exp(-(intercept + sum(coef_j * (x_j - mean_j) / scale_j))))",
+  "operating_threshold": 0.24589019574606893,
+  "operating_threshold_rule": "threshold giving sensitivity 0.80 in development training-set out-of-fold predictions; flag if p >= threshold",
+  "other_development_thresholds": {
+    "Youden": 0.2455224203060102,
+    "Sensitivity_0.85": 0.1661933167431883,
+    "Sensitivity_0.90": 0.12470716944486983
+  },
+  "sex_coding": {
+    "0": "male",
+    "1": "female"
+  },
+  "best_hyperparameters": {
+    "imbalance_method": "random_over",
+    "sampling_strategy": 0.5,
+    "shrinkage": 0.01
+  },
+  "software": {
+    "python": "3.10.16",
+    "scikit-learn": "1.6.1",
+    "imbalanced-learn": "0.13.0",
+    "numpy": "1.24.4",
+    "pandas": "2.2.3",
+    "joblib": "1.6.0",
+    "scipy": "1.13.1"
+  }
+}

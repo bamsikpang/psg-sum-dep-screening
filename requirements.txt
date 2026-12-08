@@ -1,0 +1,14 @@
+# Versions installed in the environment used for the analysis (Python 3.10.16).
+# predict.py, default parameter-file mode
+numpy==1.24.4
+pandas==2.2.3
+# predict.py --joblib (the pickled pipeline should be loaded with these exact versions)
+scikit-learn==1.6.1
+imbalanced-learn==0.13.0
+joblib==1.6.0
+scipy==1.13.1
+# training the model (code/preprocess.py, code/train.py; also needs the packages above)
+optuna==4.9.0
+xgboost==2.1.4
+lightgbm==4.7.0
+catboost==1.2.10
