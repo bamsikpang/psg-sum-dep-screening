@@ -1,7 +1,8 @@
 # Sleep-laboratory screening model for elevated depressive symptoms
 
-Code and final model for **"Identifying Elevated Depressive Symptoms Using Routinely Collected Sleep Laboratory Data"**
-(*Sleep Health*). The model estimates the probability that a patient undergoing polysomnography (PSG) has clinically
+Code and final model for **"Opportunistic case finding for depressive symptoms using routinely collected sleep
+laboratory data: development and external validation of a machine learning model"** (manuscript under review). The
+model estimates the probability that a patient undergoing polysomnography (PSG) has clinically
 significant depressive symptoms, using only demographic, anthropometric, sleep-questionnaire (PSQI) and PSG summary
 variables that are routinely collected in sleep-laboratory practice. No depression or anxiety questionnaire is used as
 a predictor.
@@ -149,7 +150,6 @@ selected predictors, OOF predictions, hyperparameters, thresholds and predicted 
 `build_release.py` regenerates `model/`, this README, `requirements.txt` and `.gitignore` from the analysis outputs and
 checks the exported parameters against the pipeline.
 
-## Citation and license
+## Citation
 
-Please cite the *Sleep Health* article above. A license has not yet been chosen; until one is added, all rights are
-reserved by the authors.
+Please cite the article above; the journal reference will be added here on publication.
